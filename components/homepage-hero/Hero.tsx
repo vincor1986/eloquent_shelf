@@ -37,11 +37,14 @@ const Hero = ({ featuredSummary }: Props) => {
           src={desktopHeroImage}
           alt="Enchanted library"
           className="hidden min-[1600px]:block h-auto w-3/5 ml-120 opacity-80"
+          preload
+
         />
         <Image
           src={mobileHeroImage}
           alt="Enchanted library"
           className="block min-[1600px]:hidden h-auto w-full mask:linear-gradient(to_bottom,black_0%,black_30%,transparent_100%) [-webkit-mask-image:linear-gradient(to_bottom,black_0%,black_30%,transparent_100%)]"
+          preload
         />
         {/* Large screen hero content */}
         <div className="absolute min-[1600px]:flex hidden h-full w-full top-0 left-0">
