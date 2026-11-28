@@ -5,7 +5,6 @@ import Newsletter from "@/components/newsletter/Newsletter";
 import HorizontalListView from "@/components/list-view/HorizontalListView";
 
 import { fetchSummariesWithQuery, fetchHomepageFeatured } from "@/actions/cms";
-import HomepageSearch from "@/components/homepage-hero/HomepageSearch";
 import { Book } from "@/types/book";
 
 const Home = async () => {
@@ -24,8 +23,6 @@ const Home = async () => {
 
   return (
     <div className="">
-      <HomepageSearch />
-      <Quote />
       <Hero featuredSummary={featuredSummary || null} />
       {summaries && summaries.length && !error ? (
         <HorizontalListView

@@ -21,7 +21,7 @@ const RecipientRadio = ({ formData, setFormData, setFormIndex }: Props) => {
   };
 
   return (
-    <div className="w-full p-4 border border-zinc-200 rounded-md text-primary">
+    <div className="w-full p-4 border border-zinc-200 rounded-md text-primary bg-white">
       <h2 className="text-xl font-medium mb-4">Who are you shopping for?</h2>
       <div className="flex flex-col gap-4">
         <label className="flex items-center gap-2">

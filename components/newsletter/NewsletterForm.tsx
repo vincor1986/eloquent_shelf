@@ -64,7 +64,7 @@ const NewsletterForm = () => {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="Enter your email"
-            className="p-2 border border-gray-300 rounded-sm text-primary focus:outline-primary"
+            className="p-2 border border-gray-300 rounded-sm text-primary focus:outline-primary bg-white"
             required
           />
           <p className="mt-2 italic text-zinc-400">

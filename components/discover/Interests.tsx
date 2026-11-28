@@ -39,7 +39,7 @@ const Interests = ({ formData, setFormData, setFormIndex }: Props) => {
   };
 
   return (
-    <div className="w-full p-4 border border-zinc-200 rounded-md text-primary">
+    <div className="w-full p-4 border border-zinc-200 rounded-md text-primary bg-white">
       <h2 className="text-xl font-medium mb-2">
         What are {formData.forMe ? "your" : "their"} interests?
       </h2>

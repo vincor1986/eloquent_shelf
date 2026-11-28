@@ -19,7 +19,7 @@ const GridItem = ({
   if (!cover_image) return null;
 
   return (
-    <div className="col-span-1 row-span-1 min-h-[260px] flex border border-light-gold/50 shadow-lg rounded-md overflow-hidden p-4 text-primary">
+    <div className="col-span-1 row-span-1 min-h-[260px] flex border border-light-gold/50 shadow-lg rounded-md overflow-hidden p-4 text-primary bg-white">
       <Link href={`/summary/${slug}`}>
         <div className="h-full flex items-center justify-center">
           <Image

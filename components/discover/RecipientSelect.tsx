@@ -15,7 +15,7 @@ const RecipientSelect = ({ formData, setFormData, setFormIndex }: Props) => {
   };
 
   return (
-    <div className="w-full p-4 border border-zinc-200 rounded-md text-primary">
+    <div className="w-full p-4 border border-zinc-200 rounded-md text-primary bg-white">
       <h2 className="text-xl font-medium mb-2">Who are you shopping for?</h2>
       <p className="mb-4 italic">Please select one option:</p>
       <div className="flex gap-4">

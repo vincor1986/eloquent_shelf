@@ -1,8 +1,6 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
   font-family: var(--font-copse);
 }
 
@@ -10,6 +8,8 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-primary: #15475e;
+  --color-dark-primary: #10374A;
+  --color-dark-purple: #40374A;
   --color-secondary: #0069a8;
   --color-gold: #ceb057;
   --color-light-gold: #d5c681;
@@ -37,4 +37,16 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-copse), serif;
+}
+
+.curve::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  bottom: -4px;
+  left: 10%;
+  width: 80%;
+  height: 20px;
+  background: white;
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
 }

@@ -8,7 +8,7 @@ import aiSymbol from "@/public/images/icons/ai.png";
 const DiscoverAdvert = () => {
   return (
     <Link href="/discover">
-      <div className="relative flex items-center flex-col gap-4 w-full p-6 mt-12 lg:mt-0 rounded-lg overflow-hidden text-primary">
+      <div className="relative flex items-center flex-col gap-4 w-full p-6 mt-12 lg:mt-0 bg-white rounded-lg overflow-hidden text-primary">
         <div className="bg-secondary/10 absolute -top-10 -left-10 w-[150%] h-25 rotate-5" />
         <div className="bg-forest/30 absolute -bottom-10 -left-10 w-[150%] h-25 rotate-5" />
         <div className="w-min rounded-full mx-auto p-3 flex items-center justify-center">

@@ -9,7 +9,7 @@ const GiftCardAdvert = () => {
   return (
     <Link href={url} target="_blank" rel="noopener noreferrer">
       <hr className="my-8 border border-zinc-300" />
-      <div className="my-8 p-4 lg:px-6 flex flex-col lg:flex-row gap-4 max-w-[900px] mx-auto cursor-pointer rounded-xl bg-parchment lg:items-center shadow-lg">
+      <div className="my-8 p-4 lg:px-6 flex flex-col lg:flex-row gap-4 max-w-[900px] mx-auto cursor-pointer rounded-xl bg-white lg:items-center shadow-lg">
         <Image
           src={giftCardImage}
           alt="Bookshop.org Gift Card"

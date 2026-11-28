@@ -3,7 +3,6 @@ import Link from "next/link";
 
 import navigationLinks from "@/data/navigationLinks";
 import { MenuIcon } from "lucide-react";
-import React from "react";
 
 type Props = {
   closeMenu: () => void;
@@ -30,7 +29,6 @@ const MobileMenu = ({ closeMenu }: Props) => {
           <MenuIcon />
         </div>
         <div className="h-1 bg-light-gold w-full mb-12" />
-
         <ul>
           {navigationLinks.map((link) => (
             <li

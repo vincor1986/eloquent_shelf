@@ -13,7 +13,7 @@ type Props = {
 const BlogListItem = ({ blog }: Props) => {
   return (
     <Link href={`/blog/${blog.slug}`}>
-      <div className="grid grid-cols-1  grid-rows-5 lg:grid-rows-8 p-4 border border-zinc-200 rounded-md hover:shadow-lg hover:bg-secondary/10 transition-all duration-300">
+      <div className="grid grid-cols-1 grid-rows-5 lg:grid-rows-8 p-4 bg-white border border-zinc-200 rounded-md hover:shadow-lg hover:bg-secondary/10 transition-all duration-300">
         <h1 className="text-primary text-xl row-span-1 lg:row-span-2 line-clamp-3 text-ellipsis">
           {blog.title}
           <span className="text-secondary">

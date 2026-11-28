@@ -35,7 +35,7 @@ const Featured = ({
             src={imageURL(cover_image.asset._ref)}
             width={150}
             height={200}
-            className="max-w-[100px] lg:max-w-[200px] h-auto m-2"
+            className="max-w-[100px] lg:max-w-[200px] h-auto m-2 rounded-sm"
             alt={`cover image for ${title}`}
           />
         </Link>

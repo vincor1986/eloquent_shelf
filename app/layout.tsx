@@ -42,13 +42,13 @@ const RootLayout: React.FC<{ children: React.ReactNode }> = async ({ children })
   const consent = await getCookieConsent();
 
   return (
-    <html lang="en">
+    <html lang="en" className="bg-parchment">
       <body
-        className={`${copse.variable} antialiased w-full text-black bg-white`}
+        className={`${copse.variable} antialiased w-full text-black bg-parchment`}
       >
         <RegionProvider>
           <Header />
-          <main className="relative px-4 py-8 max-w-[1200px] min-h-[calc(100vh-56px-147px)] mx-auto bg-white text-black">
+          <main className="relative px-4 py-8 max-w-[1200px] min-h-[calc(100vh-56px-147px)] mx-auto text-black bg-parchment">
             {children}
           </main>
           <Footer />

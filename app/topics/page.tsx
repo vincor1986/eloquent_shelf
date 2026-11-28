@@ -19,7 +19,7 @@ const TopicItem = ({ catName, count }: Props) => {
     <Link href={`/topics/${slug}`}>
       <div
         key={catName}
-        className="bg-secondary p-2 rounded-sm text-white hover:bg-primary transition-colors duration-300 cursor-pointer"
+        className="bg-primary px-4 py-2 rounded-sm text-white hover:bg-dark-primary transition-colors duration-300 cursor-pointer"
       >
         {catName} ({count})
       </div>
@@ -87,11 +87,13 @@ const TopicSelectPage = async () => {
               className="text-primary flex flex-col gap-1 border border-zinc-100 rounded-sm p-4 mb-6"
             >
               <h2 className="text-2xl font-semibold mb-4">{letter}</h2>
-              {sorted
-                .filter((cat) => cat.charAt(0).toUpperCase() === letter)
-                .map((cat) => (
-                  <TopicItem key={cat} catName={cat} count={data[cat]} />
-                ))}
+              <div className="flex flex-wrap gap-2">
+                {sorted
+                  .filter((cat) => cat.charAt(0).toUpperCase() === letter)
+                  .map((cat) => (
+                    <TopicItem key={cat} catName={cat} count={data[cat]} />
+                  ))}
+              </div>
             </div>
           ))}
       </div>

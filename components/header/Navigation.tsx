@@ -1,15 +1,16 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 import navigationLinks from "@/data/navigationLinks";
-import { usePathname } from "next/navigation";
 
 const Navigation = () => {
   const currentUrl = usePathname();
 
   return (
-    <nav className="hidden lg:flex items-center gap-8">
+    <nav className="hidden lg:flex items-center gap-6">
+     
       {navigationLinks.map((link) => {
         const active = currentUrl.startsWith(link.href);
 

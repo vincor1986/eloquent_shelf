@@ -40,7 +40,7 @@ const Categories = ({ formData, setFormData, setFormIndex, resetResults }: Props
   };
 
   return (
-    <div className="w-full p-4 border border-zinc-200 rounded-md text-primary">
+    <div className="w-full p-4 border border-zinc-200 rounded-md text-primary bg-white">
       <h2 className="text-xl font-medium mb-2">
         What type of non-fiction books are you interested in looking at?
       </h2>
